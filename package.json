@@ -1,0 +1,31 @@
+{
+  "name": "stardew-sve-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic CLI and MIT dataset for Stardew Valley 1.6 + Stardew Valley Expanded (SVE) NPC birthdays, loved gifts, and Monster Slayer Hero goals.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./data": "./data/sve-catalog.json"
+  },
+  "bin": {
+    "sve-check": "./bin/sve-check.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/test.mjs"
+  },
+  "keywords": [
+    "stardew-valley",
+    "stardew-valley-expanded",
+    "sve",
+    "perfection",
+    "monster-slayer",
+    "gifts",
+    "birthdays",
+    "cli"
+  ]
+}

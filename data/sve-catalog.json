@@ -1,0 +1,881 @@
+{
+  "npcs": [
+    {
+      "id": "Abigail",
+      "name": "Abigail",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "fall",
+      "birthdayDay": 13,
+      "loves": [
+        "Amethyst",
+        "Pumpkin",
+        "Spicy Eel"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Alex",
+      "name": "Alex",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "summer",
+      "birthdayDay": 13,
+      "loves": [
+        "Complete Breakfast",
+        "Salmon Dinner"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Elliott",
+      "name": "Elliott",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "fall",
+      "birthdayDay": 5,
+      "loves": [
+        "Crab Cakes",
+        "Duck Feather",
+        "Lobster"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Emily",
+      "name": "Emily",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "spring",
+      "birthdayDay": 27,
+      "loves": [
+        "Amethyst",
+        "Cloth",
+        "Wool"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Haley",
+      "name": "Haley",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "spring",
+      "birthdayDay": 14,
+      "loves": [
+        "Coconut",
+        "Pink Cake",
+        "Sunflower"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Harvey",
+      "name": "Harvey",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "winter",
+      "birthdayDay": 14,
+      "loves": [
+        "Coffee",
+        "Pickles",
+        "Truffle Oil"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Leah",
+      "name": "Leah",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "winter",
+      "birthdayDay": 23,
+      "loves": [
+        "Goat Cheese",
+        "Salad",
+        "Truffle"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Maru",
+      "name": "Maru",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "summer",
+      "birthdayDay": 10,
+      "loves": [
+        "Battery Pack",
+        "Cauliflower",
+        "Strawberry"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Penny",
+      "name": "Penny",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "fall",
+      "birthdayDay": 2,
+      "loves": [
+        "Diamond",
+        "Emerald",
+        "Melon"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Sam",
+      "name": "Sam",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "summer",
+      "birthdayDay": 17,
+      "loves": [
+        "Cactus Fruit",
+        "Maple Bar",
+        "Pizza"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Sebastian",
+      "name": "Sebastian",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "winter",
+      "birthdayDay": 10,
+      "loves": [
+        "Frozen Tear",
+        "Obsidian",
+        "Sashimi"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Shane",
+      "name": "Shane",
+      "source": "vanilla",
+      "datable": true,
+      "birthdaySeason": "spring",
+      "birthdayDay": 20,
+      "loves": [
+        "Beer",
+        "Hot Pepper",
+        "Pizza"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Caroline",
+      "name": "Caroline",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "winter",
+      "birthdayDay": 7,
+      "loves": [
+        "Fish Taco",
+        "Green Tea",
+        "Summer Spangle"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Clint",
+      "name": "Clint",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "winter",
+      "birthdayDay": 26,
+      "loves": [
+        "Amethyst",
+        "Gold Bar",
+        "Omni Geode"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Demetrius",
+      "name": "Demetrius",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "summer",
+      "birthdayDay": 19,
+      "loves": [
+        "Bean Hotpot",
+        "Ice Cream",
+        "Strawberry"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Dwarf",
+      "name": "Dwarf",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "summer",
+      "birthdayDay": 22,
+      "loves": [
+        "Amethyst",
+        "Emerald",
+        "Lemon Stone"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Evelyn",
+      "name": "Evelyn",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "winter",
+      "birthdayDay": 20,
+      "loves": [
+        "Beet",
+        "Chocolate Cake",
+        "Diamond"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "George",
+      "name": "George",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "fall",
+      "birthdayDay": 24,
+      "loves": [
+        "Fried Mushroom",
+        "Leek"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Gus",
+      "name": "Gus",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "summer",
+      "birthdayDay": 8,
+      "loves": [
+        "Diamond",
+        "Escargot",
+        "Orange"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Jas",
+      "name": "Jas",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "summer",
+      "birthdayDay": 4,
+      "loves": [
+        "Fairy Rose",
+        "Pink Cake",
+        "Plum Pudding"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Jodi",
+      "name": "Jodi",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "fall",
+      "birthdayDay": 11,
+      "loves": [
+        "Chocolate Cake",
+        "Crispy Bass",
+        "Diamond"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Kent",
+      "name": "Kent",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "spring",
+      "birthdayDay": 4,
+      "loves": [
+        "Fiddlehead Risotto",
+        "Roasted Hazelnuts"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Krobus",
+      "name": "Krobus",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "winter",
+      "birthdayDay": 1,
+      "loves": [
+        "Diamond",
+        "Pumpkin",
+        "Void Egg"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Leo",
+      "name": "Leo",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "summer",
+      "birthdayDay": 26,
+      "loves": [
+        "Duck Feather",
+        "Mango",
+        "Poi"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Lewis",
+      "name": "Lewis",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "spring",
+      "birthdayDay": 7,
+      "loves": [
+        "Autumn's Bounty",
+        "Glazed Yams",
+        "Hot Pepper"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Linus",
+      "name": "Linus",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "winter",
+      "birthdayDay": 3,
+      "loves": [
+        "Blueberry Tart",
+        "Cactus Fruit",
+        "Yam"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Marnie",
+      "name": "Marnie",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "fall",
+      "birthdayDay": 18,
+      "loves": [
+        "Diamond",
+        "Farmer's Lunch",
+        "Pink Cake"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Pam",
+      "name": "Pam",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "spring",
+      "birthdayDay": 18,
+      "loves": [
+        "Beer",
+        "Cactus Fruit",
+        "Parsnip"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Pierre",
+      "name": "Pierre",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "spring",
+      "birthdayDay": 26,
+      "loves": [
+        "Fried Calamari"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Robin",
+      "name": "Robin",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "fall",
+      "birthdayDay": 21,
+      "loves": [
+        "Goat Cheese",
+        "Peach",
+        "Spaghetti"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Sandy",
+      "name": "Sandy",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "fall",
+      "birthdayDay": 15,
+      "loves": [
+        "Crocus",
+        "Daffodil",
+        "Sweet Pea"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Vincent",
+      "name": "Vincent",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "spring",
+      "birthdayDay": 10,
+      "loves": [
+        "Cranberry Candy",
+        "Grape",
+        "Pink Cake"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Willy",
+      "name": "Willy",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "summer",
+      "birthdayDay": 24,
+      "loves": [
+        "Catfish",
+        "Diamond",
+        "Octopus"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Wizard",
+      "name": "Wizard",
+      "source": "vanilla",
+      "datable": false,
+      "birthdaySeason": "winter",
+      "birthdayDay": 17,
+      "loves": [
+        "Purple Mushroom",
+        "Solar Essence",
+        "Void Essence"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Pelican Town"
+    },
+    {
+      "id": "Sophia",
+      "name": "Sophia",
+      "source": "sve",
+      "datable": true,
+      "birthdaySeason": "winter",
+      "birthdayDay": 27,
+      "loves": [
+        "Fairy Rose",
+        "Grampleton Orange Chicken",
+        "Puppyfish"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": "Hates Rabbit's Foot",
+      "note": "Blue Moon Vineyard"
+    },
+    {
+      "id": "Victor",
+      "name": "Victor",
+      "source": "sve",
+      "datable": true,
+      "birthdaySeason": "summer",
+      "birthdayDay": 20,
+      "loves": [
+        "Aged Blue Moon Wine",
+        "Battery Pack",
+        "Spaghetti"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Jenkins Residence"
+    },
+    {
+      "id": "Olivia",
+      "name": "Olivia",
+      "source": "sve",
+      "datable": true,
+      "birthdaySeason": "spring",
+      "birthdayDay": 11,
+      "loves": [
+        "Golden Mask",
+        "Wine",
+        "Chocolate Cake"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Jenkins Residence"
+    },
+    {
+      "id": "Claire",
+      "name": "Claire",
+      "source": "sve",
+      "datable": true,
+      "birthdaySeason": "fall",
+      "birthdayDay": 9,
+      "loves": [
+        "Apricot",
+        "Green Tea",
+        "Sunflower"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "JojaMart / Movie Theater"
+    },
+    {
+      "id": "Lance",
+      "name": "Lance",
+      "source": "sve",
+      "datable": true,
+      "birthdaySeason": "spring",
+      "birthdayDay": 8,
+      "loves": [
+        "Tropical Curry",
+        "Galaxy Soul",
+        "Void Shard",
+        "Daggerfish",
+        "Monster Mushroom",
+        "Golden Pumpkin"
+      ],
+      "universalLovesWork": false,
+      "universalLoveException": "Universal Loves DO NOT work on Lance (Golden Pumpkin and 1.6 Stardrop Tea still work)",
+      "note": "Volcano Forge / Highlands / Fable Reef"
+    },
+    {
+      "id": "Andy",
+      "name": "Andy",
+      "source": "sve",
+      "datable": false,
+      "birthdaySeason": "spring",
+      "birthdayDay": 16,
+      "loves": [
+        "Beer",
+        "Blackberry Cobbler",
+        "Farmer's Lunch"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Fairhaven Farm"
+    },
+    {
+      "id": "Susan",
+      "name": "Susan",
+      "source": "sve",
+      "datable": false,
+      "birthdaySeason": "fall",
+      "birthdayDay": 19,
+      "loves": [
+        "Chocolate Cake",
+        "Pancakes",
+        "Red Plate"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Emerald Farm (Railroad)"
+    },
+    {
+      "id": "Martin",
+      "name": "Martin",
+      "source": "sve",
+      "datable": false,
+      "birthdaySeason": "summer",
+      "birthdayDay": 11,
+      "loves": [
+        "Big Bark Burger",
+        "Ice Cream",
+        "Juice"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "JojaMart / Library"
+    },
+    {
+      "id": "Morgan",
+      "name": "Morgan",
+      "source": "sve",
+      "datable": false,
+      "birthdaySeason": "fall",
+      "birthdayDay": 28,
+      "loves": [
+        "Void Egg",
+        "Iridium Bar",
+        "Monster Fruit"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Wizard Tower (Year 3+)"
+    },
+    {
+      "id": "Apples",
+      "name": "Apples",
+      "source": "sve",
+      "datable": false,
+      "birthdaySeason": "spring",
+      "birthdayDay": 1,
+      "loves": [
+        "Starfruit"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Aurora Vineyard (200 Starfruit quest)"
+    },
+    {
+      "id": "MarlonFay",
+      "name": "Marlon",
+      "source": "sve",
+      "datable": false,
+      "birthdaySeason": "winter",
+      "birthdayDay": 16,
+      "loves": [
+        "Aged Blue Moon Wine",
+        "Roots Platter",
+        "Void Essence"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Adventurer Guild"
+    },
+    {
+      "id": "GuntherSilvian",
+      "name": "Gunther",
+      "source": "sve",
+      "datable": false,
+      "birthdaySeason": "winter",
+      "birthdayDay": 8,
+      "loves": [
+        "Bean Hotpot",
+        "Elvish Jewelry",
+        "Salmon Dinner"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Archaeology Office (60+ donations)"
+    },
+    {
+      "id": "Scarlett",
+      "name": "Scarlett",
+      "source": "sve",
+      "datable": true,
+      "birthdaySeason": "summer",
+      "birthdayDay": 15,
+      "loves": [
+        "Cherry",
+        "Goat Cheese",
+        "Honey"
+      ],
+      "universalLovesWork": true,
+      "universalLoveException": null,
+      "note": "Grampleton / Sophia 8-heart unlock"
+    }
+  ],
+  "monsterGoals": [
+    {
+      "id": "slimes",
+      "name": "Slimes",
+      "target": 1000,
+      "reward": "Slime Charmer Ring",
+      "countedEnemies": [
+        "Green Slime",
+        "Frost Jelly",
+        "Sludge",
+        "Tiger Slime",
+        "Prismatic Slime"
+      ]
+    },
+    {
+      "id": "void",
+      "name": "Void Spirits",
+      "target": 150,
+      "reward": "Savage Ring",
+      "countedEnemies": [
+        "Shadow Brute",
+        "Shadow Shaman",
+        "Shadow Sniper"
+      ]
+    },
+    {
+      "id": "bats",
+      "name": "Bats",
+      "target": 200,
+      "reward": "Vampire Ring",
+      "countedEnemies": [
+        "Bat",
+        "Frost Bat",
+        "Lava Bat",
+        "Iridium Bat"
+      ]
+    },
+    {
+      "id": "skeletons",
+      "name": "Skeletons",
+      "target": 50,
+      "reward": "Skeleton Mask",
+      "countedEnemies": [
+        "Skeleton",
+        "Skeleton Mage"
+      ]
+    },
+    {
+      "id": "insects",
+      "name": "Cave Insects",
+      "target": 80,
+      "reward": "Insect Head",
+      "countedEnemies": [
+        "Bug",
+        "Cave Fly",
+        "Grub",
+        "Mutant Fly",
+        "Mutant Grub"
+      ]
+    },
+    {
+      "id": "duggies",
+      "name": "Duggies",
+      "target": 30,
+      "reward": "Hard Hat",
+      "countedEnemies": [
+        "Duggy",
+        "Magma Duggy"
+      ]
+    },
+    {
+      "id": "dust",
+      "name": "Dust Sprites",
+      "target": 500,
+      "reward": "Burglar's Ring",
+      "countedEnemies": [
+        "Dust Spirit"
+      ]
+    },
+    {
+      "id": "crabs",
+      "name": "Rock Crabs",
+      "target": 60,
+      "reward": "Crabshell Ring",
+      "countedEnemies": [
+        "Rock Crab",
+        "Lava Crab",
+        "Iridium Crab"
+      ]
+    },
+    {
+      "id": "mummies",
+      "name": "Mummies",
+      "target": 100,
+      "reward": "Arcane Hat",
+      "countedEnemies": [
+        "Mummy"
+      ]
+    },
+    {
+      "id": "dinosaurs",
+      "name": "Pepper Rex",
+      "target": 50,
+      "reward": "Knight's Helmet",
+      "countedEnemies": [
+        "Pepper Rex"
+      ]
+    },
+    {
+      "id": "serpents",
+      "name": "Serpents",
+      "target": 250,
+      "reward": "Napalm Ring",
+      "countedEnemies": [
+        "Serpent",
+        "Royal Serpent"
+      ]
+    },
+    {
+      "id": "magma",
+      "name": "Magma Sprites",
+      "target": 150,
+      "reward": "Marlon's Phone",
+      "countedEnemies": [
+        "Magma Sprite",
+        "Magma Sparker"
+      ]
+    }
+  ]
+}
